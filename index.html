@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Poke Web</title>
+    <link rel="icon" href="data:," />
+    link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="shortcut icon" href="images/pokeweb.png" type="image/x-icon">
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <div class="sidebar">
+      <div class="brand">Poke Web</div>
+      <nav>
+        <ul>
+          <li><a href="#" id="navHome">Home</a></li>
+          <li><a href="#" id="navBrowse">Browse</a></li>
+          <li><a href="#" id="navFavorites">Favorites</a></li>
+          <li><a href="#" id="navAbout">About</a></li>
+        </ul>
+      </nav>
+      <div class="sidebar-footer">© Poke Web</div>
+    </div>
+
+    <main class="main">
+      <header class="topbar">
+        <button
+          id="menuBtn"
+          class="menu-icon"
+          aria-label="Toggle menu"
+          title="Menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <h1>Discover Pokémon</h1>
+        <input
+          id="searchInput"
+          class="search-input"
+          type="search"
+          placeholder="Search Pokémon by name..."
+          aria-label="Search Pokémon"
+        />
+        <button
+          id="searchBtn"
+          class="search-icon"
+          aria-label="Search"
+          title="Search"
+        >
+          🔍
+        </button>
+      </header>
+      <div id="mobileMenu" class="mobile-menu" style="display: none">
+        <nav>
+          <a href="#" id="mobileNavHome">Home</a>
+          <a href="#" id="mobileNavBrowse">Browse</a>
+          <a href="#" id="mobileNavFavorites">Favorites</a>
+          <a href="#" id="mobileNavAbout">About</a>
+        </nav>
+      </div>
+
+      <div id="searchModal" class="search-modal">
+        <div class="search-modal-content">
+          <input
+            id="searchInputModal"
+            type="search"
+            placeholder="Search Pokémon by name..."
+            aria-label="Search Pokémon"
+          />
+        </div>
+      </div>
+
+      <section class="slideshow-wrap">
+        <div class="slideshow-container" aria-label="Pokémon slideshow">
+          <div id="slidesContainer"></div>
+          <button class="prev-button" id="prevBtn" aria-label="Previous">
+            &#10094;
+          </button>
+          <button class="next-button" id="nextBtn" aria-label="Next">
+            &#10095;
+          </button>
+        </div>
+      </section>
+
+      <section class="grid-section">
+        <h2>More Pokémon</h2>
+        <div id="gridContainer" class="grid"></div>
+      </section>
+
+      <!-- Favorites section (hidden until user opens Favorites) -->
+      <section id="favoritesSection" class="grid-section" style="display: none">
+        <h2>Your Favorites</h2>
+        <div id="favoritesContainer" class="grid"></div>
+      </section>
+    </main>
+
+    <!-- details modal -->
+    <div id="modal" class="modal" aria-hidden="true">
+      <div class="modal-content">
+        <button id="modalClose" class="modal-close">×</button>
+        <div id="modalBody"></div>
+      </div>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
